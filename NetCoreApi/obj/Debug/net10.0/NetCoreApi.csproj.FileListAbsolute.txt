@@ -278,3 +278,4 @@
 /Volumes/Respaldos/Uniandes/Estudiantes/Aplicaciones Web/Proyectos/netCoreMac/NetCoreApi/obj/Debug/net10.0/NetCoreApi.pdb
 /Volumes/Respaldos/Uniandes/Estudiantes/Aplicaciones Web/Proyectos/netCoreMac/NetCoreApi/obj/Debug/net10.0/NetCoreApi.genruntimeconfig.cache
 /Volumes/Respaldos/Uniandes/Estudiantes/Aplicaciones Web/Proyectos/netCoreMac/NetCoreApi/obj/Debug/net10.0/ref/NetCoreApi.dll
+/Volumes/Respaldos/Uniandes/Estudiantes/Aplicaciones Web/Proyectos/netCoreMac/NetCoreApi/obj/Debug/net10.0/NetCoreApi.sourcelink.json
